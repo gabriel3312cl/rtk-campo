@@ -1,0 +1,3 @@
+<resources>
+    <style name="Theme.RtkCampo" parent="android:Theme.Material.Light.NoActionBar" />
+</resources>

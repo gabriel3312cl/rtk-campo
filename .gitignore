@@ -1,0 +1,20 @@
+# Gradle y compilación
+.gradle/
+build/
+local.properties
+
+# Binarios generados
+*.apk
+*.aab
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+captures/
+.kotlin/
+
+# Sistema
+.DS_Store
+
+# Capturas con ubicación real, no publicar
+captura-mapa-*.png
